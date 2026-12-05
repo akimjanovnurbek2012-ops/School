@@ -1,13 +1,25 @@
 #header {
-  background-image: url("/public/Header/Header-fon.png");
-  width: 1440%;
-  height: 107px;
-  opacity: 1;
+  padding: 30px 0;
+  background-color: #2435a1;
   .header {
     display: flex;
-    justify-content: space-around;
-    .header-data{
-        display: flex;
+    align-items: center;
+    justify-content: space-between;
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 100px;
+      a {
+        font-weight: 700;
+        font-size: 14px;
+        color: white;
+      }
+      select {
+        font-weight: 700;
+        font-size: 14px;
+        background-color: transparent;
+        color: white;
+      }
     }
   }
 }

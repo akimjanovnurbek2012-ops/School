@@ -1,14 +1,11 @@
-
-import Header from "./components/layout/Header/Header"
-
+import Header from "./components/layout/Header/Header";
 
 const App = () => {
   return (
     <div className="APP">
-      <Header/>
+      <Header />
     </div>
-  )
-}
+  );
+};
 
-export default App
-
+export default App;
