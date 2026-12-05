@@ -1,0 +1,13 @@
+#header {
+  background-image: url("/public/Header/Header-fon.png");
+  width: 1440%;
+  height: 107px;
+  opacity: 1;
+  .header {
+    display: flex;
+    justify-content: space-around;
+    .header-data{
+        display: flex;
+    }
+  }
+}
