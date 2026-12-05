@@ -1,0 +1,31 @@
+#girl {
+  background-image: url("/public/Girl/Vector.png");
+  width: 100%;
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: contain;
+  .girl {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .girl-data {
+      h1 {
+        font-weight: 700;
+        font-size: 38px;
+        line-height: 70px;
+        letter-spacing: 0.2px;
+        color: white;
+        margin-bottom: 20px;
+      }
+      p {
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 20px;
+        line-height: 100%;
+        letter-spacing: 0.2px;
+        color: white;
+        margin-bottom: 30px;
+      }
+    }
+  }
+}
